@@ -27,10 +27,10 @@ Determined fast learner dedicated to leveraging advanced data to drive global im
 
 <div align="center">
 
-[![Download Resume](https://img.shields.io/badge/Resume-Download%20PDF-4CAF50?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://raw.githubusercontent.com/pityasteaghes04/pityasteaghes04/main/pityas-teaghes-resume.pdf)
+[![Download Resume](https://img.shields.io/badge/Resume-Download%20PDF-4CAF50?style=for-the-badge&labelColor=4B2E83&logo=adobeacrobatreader&logoColor=white)](https://raw.githubusercontent.com/pityasteaghes04/pityasteaghes04/main/pityas-teaghes-resume.pdf)
 
-[![View PDF](https://img.shields.io/badge/Resume-View%20Direct-555555?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/pityasteaghes04/pityasteaghes04/blob/main/pityas-teaghes-resume.pdf)
-&nbsp;&nbsp;
+[![View PDF](https://img.shields.io/badge/Resume-View%20Direct-B7A57A?style=for-the-badge&labelColor=4B2E83&logo=googlechrome&logoColor=white)](https://github.com/pityasteaghes04/pityasteaghes04/blob/main/pityas-teaghes-resume.pdf)
+  
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2196F3?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pityasteaghes)
 
