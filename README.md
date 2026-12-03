@@ -4,9 +4,9 @@
 
 ### **Integrated Systems | Information Technology & Security**
 
-![University](https://img.shields.io/badge/University%20of%20Washington-Bothell-4B2E83?style=for-the-badge&logo=googlescholar&logoColor=B7A57A)
+![University](https://img.shields.io/badge/University%20of%20Washington-Bothell-4B2E83?style=for-the-badge&labelColor=4B2E83&logo=googlescholar&logoColor=B7A57A)
 
-![Status](https://img.shields.io/badge/Status-2027%20New%20Grad%20%7C%20Data%20%26%20Analytics-B7A57A?style=for-the-badge&logo=linkedin&logoColor=white)
+![Status](https://img.shields.io/badge/Status-2027%20New%20Grad%20%7C%20Data%20%26%20Analytics-B7A57A?style=for-the-badge&labelColor=4B2E83&logo=linkedin&logoColor=white)
 
 ---
 
